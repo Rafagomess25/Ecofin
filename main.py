@@ -27,7 +27,7 @@ def menu_principal():
             print("Saindo...")
             break
         else:
-            print("Opção inválida!")
+          print("sla")
 
 if __name__ == "__main__":
     menu_principal()
